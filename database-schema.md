@@ -36,6 +36,7 @@ ___
 | id          | integer   | not null, primary key |
 | contactInfo     | integer   |  |
 | attendeeEmail  | varchar(200) | not null                  |
+| attendeeURL      | text| not null |
 | going     | boolean | not null, default=false              |
 | eventId   | int | not null, foreign key    |
 | createdAt  | datetime  | not null              |
