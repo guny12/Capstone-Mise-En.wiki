@@ -10,6 +10,7 @@ ___
 | hostName  | varchar(50)   | not null     |
 | hostContact    | varchar(250)|      |
 | hostEmail       | varchar(200)| not null |
+| hostURL       | text| not null |
 | name    | varchar(100)| not null          |
 | locationName   | varchar(200)    | not null                  |
 | location  | varchar(300)  | not null                  |
