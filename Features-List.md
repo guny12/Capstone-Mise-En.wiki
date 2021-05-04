@@ -1,35 +1,48 @@
 ## 1.Create Event
 - Anyone can create a Event.
 - Events will have:  
- - Host Name (editable)
- - Host Contact info (editable)
- - Event Title (editable
- - Location Name (editable)
- - Location Address (editable)
- - Description (editable)
- - Event Date (editable)
- - Event Type (editable. Virtual/Private/Open etc)
- - Remaining Available Spots (optional/editable)
- - Meal plan (editable)
+ - Host Name 
+ - Host Contact info 
+ - Event Title 
+ - Location Name 
+ - Location Address
+ - Description 
+ - Event Date 
+ - Event Type (virtual/private/public... etc.)
+ - Meal Plan and configurations
+ - Total Cost of Event (optional)
+ - Remaining Available Spots (optional)
+ - Things needed (optional)
 
 ## 2. Host's Event Page
 - Event Creators get a unique Host URL that provides access to a Host page.
-- Whoever has access to the Host URL can:
- - Edit the Event
- - Create unique invitation URLs to send out to each attendee.
+- Whoever accesses the Host URL can:
+ - Edit all Event's fields.
+ - Create unique Event URLs to send out to each attendee.
  - Remove attendees in Event.
+ - Create a non-unique Event URL to send out to attendees (self policing)
 
+## 3. Attendee's Event Page
+- Each Attendee will receive a unique URL.
+- Whoever accesses the Attendee's URL can edit the Attendee's info in the Event:
+ - Attendee Name
+ - Attendee Contact info 
+ - Attendee Status (not/going)
+ - Event information (not editable)
 
-## 2. Meal plan
-- Meal plans will have recipe/s, with required ingredients per serving (can be per person)
-- Total amount of ingredients per event will scale based on number of people at event. 
-- Meal plans will be locked in, 2 days before event. This way host or whoever can gather ingredients.
-- Total cost can be submitted and broken up based on host settings. 
+## 4. Meal plan
+- Meal plans will have recipes, with required ingredients per serving/person
+- Total amount of ingredients needed per event will scale based on number of people at event. 
+- Meal plans can be locked in, X days before event (optional)
+- Total cost of Ingredients (optional)
+- Equipment/Things needed (optional)
 
-## 3.Comments 
-- Will have content up to 255 characters
-- Will be tied to an Event or Group. 
+_____
 
-## 6. Bonus Features
+## Bonus Features
 - Attendees can comment on Event page using their unique URL.
 - Events have Polls where attendees can vote on things (changing location, dishes, cuisine, etc).
+
+## Comments 
+- Will have content up to 255 characters
+- Will be tied to an Event
