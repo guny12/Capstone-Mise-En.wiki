@@ -49,6 +49,7 @@ ___
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | eventId    | integer   | not null, foreign key |
+| name   | varchar   | not null|
 | createdAt    | datetime  | not null              |
 | updatedAt    | datetime  | not null              |
 
