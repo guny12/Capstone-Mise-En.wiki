@@ -38,6 +38,13 @@
 - Total cost of Ingredients (optional)
 - Equipment/Things needed (optional)
 
+## 5. Users
+- Users can sign up, log in, and log out.
+- Users can use a demo log in to test the sight.
+- Users can't use certain features without logging in.
+- Logged in users have access to a list of their Events.
+- Logged out users are directed to the landing page.
+- Logged in users can delete their account and be redirected to landing page.
 _____
 
 ## Bonus Features
