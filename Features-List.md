@@ -15,20 +15,20 @@
   * Things needed (optional)
 
 ## 2. Host's Event Page
-- Event Creators get a unique Host URL that provides access to a Host page.
-- Whoever accesses the Host URL can:
- - Edit all Event's fields.
- - Create unique Event URLs to send out to each attendee.
- - Remove attendees in Event.
- - Create a non-unique Event URL to send out to attendees (self policing)
+* Event Creators get a unique Host URL that provides access to a Host page.
+* Whoever accesses the Host URL can:
+  * Edit all Event's fields.
+  * Create unique Event URLs to send out to each attendee.
+  * Remove attendees in Event.
+  * Create a non-unique Event URL to send out to attendees (self policing)
 
 ## 3. Attendee's Event Page
-- Each Attendee will receive a unique URL.
-- Whoever accesses the Attendee's URL can edit the Attendee's info in the Event:
- - Attendee Name
- - Attendee Contact info 
- - Attendee Status (not/going)
- - Event information (not editable)
+* Each Attendee will receive a unique URL.
+* Whoever accesses the Attendee's URL can edit the Attendee's info in the Event:
+  * Attendee Name
+  * Attendee Contact info 
+  * Attendee Status (not/going)
+  * Event information (not editable)
 
 ## 4. Meal plan
 - Meal plans will have recipes, with required ingredients per serving/person
