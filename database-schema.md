@@ -24,6 +24,7 @@ ___
 | updatedAt  | datetime  | not null              |
 
 &nbsp;
+___
 
 ## `attendees`
 
@@ -39,6 +40,7 @@ ___
 
 * `eventId` references `events` table (Many-to-one)
 &nbsp;
+___
 
 ## `mealplans`
 | column name | data type | details               |
@@ -51,6 +53,7 @@ ___
 
 * `eventId` references `events` table (Many-to-one)
 &nbsp;
+___
 
 ## `items`
 | column name   | data type | details               |
@@ -65,6 +68,7 @@ ___
 
 * `mealPlanId` references `mealplans` table (Many-to-one)
 &nbsp;
+___
 
 ## `comments`
 
