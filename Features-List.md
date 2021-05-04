@@ -1,18 +1,24 @@
-## 1.Events
-- Logged in users be able to create a Event in groups they are a part of. 
-- Logged in users will be able to delete Events they created, and all associated comments.
-- Logged in users will be able to add comments to a Event.
-- Logged in users will be able to join Events in groups they are a part of. This will decrease the amount of available spots per event. 
-- Creator of Events can add users to Events
-- Events will have  
- - Host account
- - Location (editable)
+## 1.Create Event
+- Anyone can create a Event.
+- Events will have:  
+ - Host Name (editable)
+ - Host Contact info (editable)
+ - Event Title (editable
+ - Location Name (editable)
+ - Location Address (editable)
  - Description (editable)
- - Meal plan
  - Event Date (editable)
- - Event Type (editable)
- - Remaining Available Spots (editable)
- - Estimated cost per serving
+ - Event Type (editable. Virtual/Private/Open etc)
+ - Remaining Available Spots (optional/editable)
+ - Meal plan (editable)
+
+## 2. Host's Event Page
+- Event Creators get a unique Host URL that provides access to a Host page.
+- Whoever has access to the Host URL can:
+ - Edit the Event
+ - Create unique invitation URLs to send out to each attendee.
+ - Remove attendees in Event.
+
 
 ## 2. Meal plan
 - Meal plans will have recipe/s, with required ingredients per serving (can be per person)
@@ -25,5 +31,5 @@
 - Will be tied to an Event or Group. 
 
 ## 6. Bonus Features
-- Users can friend other users
-- Users who are friends can message each other
+- Attendees can comment on Event page using their unique URL.
+- Events have Polls where attendees can vote on things (changing location, dishes, cuisine, etc).
