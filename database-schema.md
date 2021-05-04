@@ -20,9 +20,11 @@ ___
 | totalCost  | int |                 |
 | availableSpots  | int |                   |
 | thingsNeeded  | text |                 |
+| hostId  | int |                 |
 | createdAt  | datetime  | not null              |
 | updatedAt  | datetime  | not null              |
 
+* `hostId` references `users` table (Many-to-one)
 &nbsp;
 ___
 
