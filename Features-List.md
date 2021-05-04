@@ -1,9 +1,9 @@
 ## A. Create Event
 1. Anyone can create a Event.
 2. Events will have:  
- * Host Name 
- * Host Contact info 
- * Event Title 
+  * Host Name 
+  * Host Contact info 
+  * Event Title 
  * Location Name 
  * Location Address
  * Description 
