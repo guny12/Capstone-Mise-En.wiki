@@ -82,3 +82,22 @@ ___
 
 * `commenterURL` references `attendees` and `events` table (Many-to-one)
 &nbsp;
+
+___
+
+## `users`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| firstName          | varchar(50)   | not null     |
+| lastName          | varchar(50)| not null     |
+| email       | varchar(75)| not null, unique |
+| username    | varchar(50)| not null, unique          |
+| hashedPassword    | string    | not null                  |
+| createdAt  | datetime  | not null                  |
+| updatedAt  | datetime  | not null                  |
+
+* Unique key at `email`
+* Unique key at `username`
+&nbsp;
