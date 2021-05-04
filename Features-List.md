@@ -8,6 +8,7 @@
   * Location Address
   * Description 
   * Event Date 
+  * Event Time
   * Event Type (virtual/private/public... etc.)
   * Meal Plan and configurations
   * Total Cost of Event (optional)
