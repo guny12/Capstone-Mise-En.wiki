@@ -1,0 +1,75 @@
+# **Database Schema**
+[DrawSQL Diagram](https://drawsql.app/jim-1/diagrams/mise-en#)
+## `events`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| hostName  | varchar(50)   | not null     |
+| hostContact    | varchar(250)|      |
+| hostEmail       | varchar(200)| not null |
+| name    | varchar(100)| not null          |
+| locationName   | varchar(200)    | not null                  |
+| location  | varchar(300)  | not null                  |
+| description  | text | not null                  |
+| date  | date | not null                  |
+| startTime  | time | not null                  |
+| type  | varchar(100) | not null                  |
+| totalCost  | int |                 |
+| availableSpots  | int |                   |
+| thingsNeeded  | text |                 |
+| createdAt  | datetime  | not null              |
+| updatedAt  | datetime  | not null              |
+
+
+## `attendees`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| contactInfo     | integer   |  |
+| attendeeEmail  | varchar(200) | not null                  |
+| going     | boolean | not null, default=false              |
+| eventId   | int | not null, foreign key    |
+| createdAt  | datetime  | not null              |
+| updatedAt  | datetime  | not null              |
+
+* `eventId` references `events` table (Many-to-one)
+
+## `mealplans`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| eventId    | integer   | not null, foreign key |
+| createdAt    | datetime  | not null              |
+| updatedAt    | datetime  | not null              |
+
+
+* `eventId` references `events` table (Many-to-one)
+
+## `items`
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| mealPlanId        | integer   | not null, foreign key |
+| thing       | varchar(100)    | not null              |
+| quantity       | int    | not null, default=0               |
+| unit      | varchar(100)    |     not null          |
+| createdAt    | datetime  | not null              |
+| updatedAt    | datetime  | not null              |
+
+* `mealPlanId` references `mealplans` table (Many-to-one)
+&nbsp;
+
+## `comments`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| commenterURL        | text   | not null, foreign key |
+| comment    | text  | not null              |
+| createdAt    | datetime  | not null              |
+| updatedAt    | datetime  | not null              |
+
+* `commenterURL` references `attendees` and `events` table (Many-to-one)
+&nbsp;
