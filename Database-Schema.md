@@ -1,4 +1,4 @@
-# **Database Schema**
+
 [DrawSQL Diagram](https://drawsql.app/jim-1/diagrams/mise-en#)
 ___
 
