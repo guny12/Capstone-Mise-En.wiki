@@ -4,15 +4,15 @@
   * Host Name 
   * Host Contact info 
   * Event Title 
- * Location Name 
- * Location Address
- * Description 
- * Event Date 
- * Event Type (virtual/private/public... etc.)
- * Meal Plan and configurations
- * Total Cost of Event (optional)
- * Remaining Available Spots (optional)
- * Things needed (optional)
+  * Location Name 
+  * Location Address
+  * Description 
+  * Event Date 
+  * Event Type (virtual/private/public... etc.)
+  * Meal Plan and configurations
+  * Total Cost of Event (optional)
+  * Remaining Available Spots (optional)
+  * Things needed (optional)
 
 ## 2. Host's Event Page
 - Event Creators get a unique Host URL that provides access to a Host page.
