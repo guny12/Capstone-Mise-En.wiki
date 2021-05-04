@@ -1,5 +1,7 @@
 # **Database Schema**
 [DrawSQL Diagram](https://drawsql.app/jim-1/diagrams/mise-en#)
+___
+
 ## `events`
 
 | column name | data type | details                   |
@@ -21,6 +23,7 @@
 | createdAt  | datetime  | not null              |
 | updatedAt  | datetime  | not null              |
 
+&nbsp;
 
 ## `attendees`
 
@@ -35,6 +38,7 @@
 | updatedAt  | datetime  | not null              |
 
 * `eventId` references `events` table (Many-to-one)
+&nbsp;
 
 ## `mealplans`
 | column name | data type | details               |
@@ -46,6 +50,7 @@
 
 
 * `eventId` references `events` table (Many-to-one)
+&nbsp;
 
 ## `items`
 | column name   | data type | details               |
