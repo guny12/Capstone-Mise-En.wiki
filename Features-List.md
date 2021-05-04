@@ -3,7 +3,7 @@
 * Events will have:  
   * Host Name 
   * Host Contact info 
-  * Event Title 
+  * Event Name
   * Location Name 
   * Location Address
   * Description 
