@@ -1,6 +1,6 @@
-## A. Create Event
-1. Anyone can create a Event.
-2. Events will have:  
+## 1. Create Event
+* Anyone can create a Event.
+* Events will have:  
   * Host Name 
   * Host Contact info 
   * Event Title 
