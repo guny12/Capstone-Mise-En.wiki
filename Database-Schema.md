@@ -7,10 +7,6 @@ ___
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| hostName  | varchar(50)   | not null     |
-| hostContact    | varchar(250)|      |
-| hostEmail       | varchar(200)| not null |
-| hostUrlId       | integer| not null, foreignKey, unique |
 | name    | varchar(100)| not null          |
 | locationName   | varchar(200)    | not null                  |
 | location  | varchar(300)  | not null                  |
@@ -21,7 +17,7 @@ ___
 | totalCost  | int |                 |
 | availableSpots  | int |                   |
 | thingsNeeded  | text |                 |
-| hostId  | int |                 |
+| hostId  | int |    foreign key             |
 | createdAt  | datetime  | not null              |
 | updatedAt  | datetime  | not null              |
 
@@ -40,6 +36,7 @@ ___
 | attendeeURLId      | integer| not null, unique, foreign key|
 | going     | boolean | not null, default=false              |
 | eventId   | int | not null, foreign key  |  
+| host    | boolean | not null, default=false              |
 | createdAt  | datetime  | not null              |
 | updatedAt  | datetime  | not null              |
 
@@ -81,8 +78,7 @@ ___
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| commenterURLId       | integer   | not null, foreign key |
-| eventId   | int | not null, foreign key  |  
+| attendeeId   | int | not null, foreign key  |  
 | comment    | varchar(250)  | not null              |
 | createdAt    | datetime  | not null              |
 | updatedAt    | datetime  | not null              |
@@ -108,11 +104,3 @@ ___
 
 &nbsp;
 
-___
-
-## `urls`
-
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| attendeeId          | integer   | foreignKey     |
