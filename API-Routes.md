@@ -1,11 +1,11 @@
 # `API-Routes`
 This web app uses the following API routes
 
-### `/api/create`
-- `POST /api/create`
+### `/api/createEvent`
+- `POST /api/createEvent`
 
-### `/api/event/:eventId`
-- `GET/POST/PATCH/DELETE /api/event`
+### `/api/:eventId`
+- `GET/POST/PATCH/DELETE /api/:eventid`
 
 ### `/api/event/comments`
 - `GET/POST/PATCH/DELETE /api/event/comments`
