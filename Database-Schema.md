@@ -38,7 +38,7 @@ ___
 | attendeeEmail  | varchar(200) | not null                  |
 | attendeeURL      | text| not null |
 | going     | boolean | not null, default=false              |
-| eventId   | int | not null, foreign key    |
+| eventId   | int | not null, foreign key  |  
 | createdAt  | datetime  | not null              |
 | updatedAt  | datetime  | not null              |
 
@@ -81,11 +81,13 @@ ___
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | commenterURL        | text   | not null, foreign key |
+| eventId   | int | not null, foreign key  |  
 | comment    | text  | not null              |
 | createdAt    | datetime  | not null              |
 | updatedAt    | datetime  | not null              |
 
 * `commenterURL` references `attendees` and `events` table (Many-to-one)
+* `eventId` references `events` table (Many-to-one)
 &nbsp;
 
 ___
