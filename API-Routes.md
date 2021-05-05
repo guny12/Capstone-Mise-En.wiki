@@ -7,5 +7,5 @@ This web app uses the following API routes
 ### `/api/:eventId`
 - `GET/POST/PATCH/DELETE /api/:eventid`
 
-### `/api/event/comments`
+### `/api/:eventId/comments`
 - `GET/POST/PATCH/DELETE /api/event/comments`
