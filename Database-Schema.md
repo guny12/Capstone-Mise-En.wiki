@@ -82,7 +82,7 @@ ___
 | id            | integer   | not null, primary key          |
 | commenterURL        | text   | not null, foreign key |
 | eventId   | int | not null, foreign key  |  
-| comment    | text  | not null              |
+| comment    | varchar(250)  | not null              |
 | createdAt    | datetime  | not null              |
 | updatedAt    | datetime  | not null              |
 
