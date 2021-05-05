@@ -34,7 +34,7 @@ ___
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| contactInfo     | integer   |  |
+| contactInfo     | varchar(250)   |  |
 | attendeeEmail  | varchar(200) | not null                  |
 | attendeeURL      | text| not null |
 | going     | boolean | not null, default=false              |
