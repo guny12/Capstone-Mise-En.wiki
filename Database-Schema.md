@@ -10,7 +10,7 @@ ___
 | hostName  | varchar(50)   | not null     |
 | hostContact    | varchar(250)|      |
 | hostEmail       | varchar(200)| not null |
-| hostURL       | text| not null |
+| hostUrlId       | integer| not null, foreignKey, unique |
 | name    | varchar(100)| not null          |
 | locationName   | varchar(200)    | not null                  |
 | location  | varchar(300)  | not null                  |
@@ -34,9 +34,10 @@ ___
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
+| name     | varchar(100)   | no null  |
 | contactInfo     | varchar(250)   |  |
 | attendeeEmail  | varchar(200) | not null                  |
-| attendeeURL      | text| not null |
+| attendeeURLId      | integer| not null, unique, foreign key|
 | going     | boolean | not null, default=false              |
 | eventId   | int | not null, foreign key  |  
 | createdAt  | datetime  | not null              |
@@ -80,13 +81,13 @@ ___
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| commenterURL        | text   | not null, foreign key |
+| commenterURLId       | integer   | not null, foreign key |
 | eventId   | int | not null, foreign key  |  
 | comment    | varchar(250)  | not null              |
 | createdAt    | datetime  | not null              |
 | updatedAt    | datetime  | not null              |
 
-* `commenterURL` references `attendees` and `events` table (Many-to-one)
+* `attendeeId` references `attendees` table (Many-to-one)
 * `eventId` references `events` table (Many-to-one)
 &nbsp;
 
@@ -100,11 +101,18 @@ ___
 | firstName          | varchar(50)   | not null     |
 | lastName          | varchar(50)| not null     |
 | email       | varchar(75)| not null, unique |
-| username    | varchar(50)| not null, unique          |
+| username    | varchar(50)| not null, unique          |       
 | hashedPassword    | string    | not null                  |
 | createdAt  | datetime  | not null                  |
 | updatedAt  | datetime  | not null                  |
 
-* Unique key at `email`
-* Unique key at `username`
 &nbsp;
+
+___
+
+## `urls`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| attendeeId          | integer   | foreignKey     |
