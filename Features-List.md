@@ -35,7 +35,7 @@
 - Meal plans will have recipes, with required ingredients per serving/person
 - Total amount of ingredients needed per event will scale based on number of people at event. 
 - Meal plans can be locked in, X days before event (optional)
-- Total cost of Ingredients (optional)
+- Total cost of Ingredients (optional bonus)
 - Equipment/Things needed (optional)
 
 ## 5. Users
